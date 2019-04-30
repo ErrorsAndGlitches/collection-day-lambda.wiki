@@ -10,6 +10,11 @@ I am currently using this to jot down references and links.
 * [Let there be tests](https://python-packaging.readthedocs.io/en/latest/testing.html)
 * [Pytest: good integration practices](https://docs.pytest.org/en/latest/goodpractices.html)
 
+## CLI Entry Point
+
+* [Console Scripts Entry Point in `setup.py`](https://python-packaging.readthedocs.io/en/latest/command-line-scripts.html#the-console-scripts-entry-point)
+* [Python Apps the Right Way: entry points and scripts (using `__main__.py`)](https://chriswarrick.com/blog/2014/09/15/python-apps-the-right-way-entry_points-and-scripts/)
+
 ## AWS Lambda
 
 * [AWS Lambda Function Handler in Python](https://docs.aws.amazon.com/lambda/latest/dg/python-programming-model-handler-types.html)
